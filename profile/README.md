@@ -26,6 +26,8 @@ EL NOMBRE DE UN REPO SOLO DEBE DE TENER HASTA 25 CARACTERES PARA QUE CORRA BIEN 
 
 | CLIENTE  | PROYECTO | DESCRIPCIÓN |  
 | ---------- | ------------------------------------ | ----------------------------------------------- |
+| MEDISMART CO | MEDCO29001-MS | Servicio registro numero de venta cliente Wester Union Colombia |
+| MEDISMART CO | MEDCO28001-MS | Servicio consulta usuarios cliente Seguros Mundial Colombia |
 | MEDISMART CO | MEDCO27001-MS | Servicio consulta atenciones cliente AXIS-HEALTH Colombia |
 | MEDISMART CO | MEDCO26001-MS | Servicio Medismart Colombia, Creación Servicio Optometría Colombia |
 | MEDISMART CO | MEDCO25001-MS | Servicio Medismart Colombia, Creación Servicio Logs Colombia |
